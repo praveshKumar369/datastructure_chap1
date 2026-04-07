@@ -2,7 +2,11 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+<<<<<<< HEAD
       <module fileurl="file://$PROJECT_DIR$/CodingQUES.iml" filepath="$PROJECT_DIR$/CodingQUES.iml" />
+=======
+      <module fileurl="file://$PROJECT_DIR$/TestProject1.iml" filepath="$PROJECT_DIR$/TestProject1.iml" />
+>>>>>>> 37821d908c4a39c76848773faeb12f7fc3142173
     </modules>
   </component>
 </project>
